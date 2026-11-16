@@ -115,3 +115,24 @@ Base pago: `https://cdn.jsdelivr.net/gh/fideegz/surone-email-assets@main/kia-lin
 | image-9..11.png | Íconos de redes sociales |
 | image-12.png / image-13.png | Logos del pie |
 | kia-smart-gold.png / kia-smart-silver.png | Logo del plan (`{{imagen_plan}}`, solo pago) |
+
+
+## Sur One · One Fit canal D2C (11 correos)
+
+Imágenes de los correos del seguro deportista One Fit (cotización, beneficiarios, enlace de pago, confirmación de pago,
+formulario de vinculación, firma, bienvenidas, contratación desistida y firma rechazada). Sacadas del Figma
+"Diseño de interfaz - Ecommerce" (página Mails, flujo "Plantillas de seguro deportista") a doble resolución.
+
+Base: `https://cdn.jsdelivr.net/gh/fideegz/surone-email-assets@main/onefit-d2c/images/`
+
+| Archivo | Uso |
+|---|---|
+| logo-ads-surone.png / logo-surone.png | Cabecera (co-branding / solo Sur One) |
+| hero-fondo.jpg | Fondo del saludo "¡Hola …!" (el nombre va como texto) |
+| banner-*.png | Banners con el título dentro de la imagen |
+| pasos-1..4-*.png | Indicador "Contrata tu seguro One Fit en tan solo 4 pasos" |
+| insignia-onefit.png + insignia-franja.png | Tarjeta del plan (el nombre del plan va como texto) |
+| coberturas.png, asistencias-incluidas.png, asistencias-adicionales.png | Bloques de coberturas y asistencias |
+| icono-*.png | Íconos de información, advertencia y corazón |
+| logos-ads-sostenibilidad.png | Firma "Con el respaldo de" |
+| icono-surone-app.png, red-*.png | Pie (logo y redes) |
