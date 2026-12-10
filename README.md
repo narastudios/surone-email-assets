@@ -136,3 +136,29 @@ Base: `https://cdn.jsdelivr.net/gh/fideegz/surone-email-assets@main/onefit-d2c/i
 | icono-*.png | Íconos de información, advertencia y corazón |
 | logos-ads-sostenibilidad.png | Firma "Con el respaldo de" |
 | icono-surone-app.png, red-*.png | Pie (logo y redes) |
+
+## E-One · Correo "Tu cotización está lista" (Infobip)
+
+Correo compacto que acompaña al PDF de cotización E-One, como el de Kia Smart (sin bloques de coberturas: están en las guías de uso). La cabecera, la firma y el pie usan las imágenes de `images/` de la plantilla de Sur One.
+
+Base: `https://cdn.jsdelivr.net/gh/narastudios/surone-email-assets@main/eone-cotizacion/images/`
+
+> **Copia en narastudios (2026-12-10):** narastudios no tiene permiso de escritura en `fideegz/surone-email-assets` y el token de fideegz está vencido. Por eso estas imágenes se publicaron en la copia `narastudios/surone-email-assets`, y los correos de E-One y One Fit las toman de `https://cdn.jsdelivr.net/gh/narastudios/surone-email-assets@main/`.
+
+
+| Archivo | Medidas | Uso |
+|---|---|---|
+| hero.jpg | 1200x460 | Banner con el texto incluido (se muestra a 600x230) |
+| plan-oro.png / plan-plata.png / plan-bronce.png | 456 de ancho (3x) | "Tarjeta plan" del PDF de cotización sobre el fondo lila (`{{imagen_plan}}`, se muestra a 190 px) |
+| icono-usuario.png | | Ícono de usuario sobre el saludo |
+
+## One Fit · Correo "Tu cotización está lista" (Infobip)
+
+Correo compacto que acompaña al PDF de cotización One Fit, como el de Kia Smart. No lleva bloques de coberturas, porque están en la guía de uso. Tiene el botón "Contratar mi seguro" (`{{link_boton}}`). La cabecera, la firma y el pie usan las imágenes de `images/` de la plantilla de One Fit.
+
+Base: `https://cdn.jsdelivr.net/gh/narastudios/surone-email-assets@main/onefit-cotizacion/images/`
+
+| Archivo | Medidas | Uso |
+|---|---|---|
+| hero.jpg | 1200x460 | Banner con el texto incluido (se muestra a 600x230, alto como el de Kia). Foto del cliente, una pareja corriendo en un parque y ya ubicada a la izquierda, con sombra lila sutil. "100% digital" en celeste #8BF2FF |
+| plan-elite.png / plan-pro.png / plan-start.png | 456x576 (3x) | Tarjeta "One fit" del PDF de cotización sobre fondo lila (`{{imagen_plan}}`, se muestra a 152 px) |
