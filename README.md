@@ -162,3 +162,10 @@ Base: `https://cdn.jsdelivr.net/gh/narastudios/surone-email-assets@main/onefit-c
 |---|---|---|
 | hero.jpg | 1200x460 | Banner con el texto incluido (se muestra a 600x230, alto como el de Kia). Foto del cliente, una pareja corriendo en un parque y ya ubicada a la izquierda, con sombra lila sutil. "100% digital" en celeste #8BF2FF |
 | plan-elite.png / plan-pro.png / plan-start.png | 456x576 (3x) | Tarjeta "One fit" del PDF de cotización sobre fondo lila (`{{imagen_plan}}`, se muestra a 152 px) |
+
+## Sur One · E-One (12 correos)
+
+Imágenes (`eone-correos/images/`) y vistas previas HTML con datos de ejemplo (`eone-correos/*.html`) de los correos del seguro para vehículos eléctricos.
+
+- Base de imágenes: `https://cdn.jsdelivr.net/gh/narastudios/surone-email-assets@main/eone-correos/images/`
+- Vista previa: https://narastudios.github.io/surone-email-assets/eone-correos/
