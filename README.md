@@ -169,3 +169,5 @@ Imágenes (`eone-correos/images/`) y vistas previas HTML con datos de ejemplo (`
 
 - Base de imágenes: `https://cdn.jsdelivr.net/gh/narastudios/surone-email-assets@main/eone-correos/images/`
 - Vista previa: https://narastudios.github.io/surone-email-assets/eone-correos/
+
+- `eone-nueva-linea/`: vista previa de las guías de uso, cotizaciones y correos E-One con la línea gráfica nueva (21/12/2026). Datos de ejemplo.
